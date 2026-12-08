@@ -85,8 +85,8 @@ importers:
         specifier: 8.70.0
         version: 8.70.0(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.2)
       ui-design-brain:
-        specifier: 1.18.9
-        version: 1.18.9
+        specifier: 1.18.11
+        version: 1.18.11
       vite:
         specifier: 7.1.4
         version: 7.1.4(@types/node@24.13.3)(jiti@2.7.0)(lightningcss@1.32.0)
@@ -2935,8 +2935,8 @@ packages:
     engines: {node: '>=14.17'}
     hasBin: true
 
-  ui-design-brain@1.18.9:
-    resolution: {integrity: sha512-TmkfYvZIYywhgWoLopTjZsQUrk3XMhMGMbeRk1S/BQyzUoMHRdFkkKnAvHTggEka4lHT30QoHE4GxDqRCsejCQ==}
+  ui-design-brain@1.18.11:
+    resolution: {integrity: sha512-K4Q3vxmxbBNa2p41LTKWuCRlLsN8DhHrSVrNx8WU4PM3QrCe7udX/wevSCyDluYDCP/TIwLPNvOg0EmiZjp9oQ==}
     engines: {node: '>=24.14.0'}
     hasBin: true
 
@@ -5948,7 +5948,7 @@ snapshots:
 
   typescript@5.9.2: {}
 
-  ui-design-brain@1.18.9: {}
+  ui-design-brain@1.18.11: {}
 
   unbox-primitive@1.1.0:
     dependencies:
